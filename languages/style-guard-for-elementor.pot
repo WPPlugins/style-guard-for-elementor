@@ -1,0 +1,317 @@
+msgid ""
+msgstr "Project-Id-Version: Style Guard for Elementor 1.2.2\nLanguage: \nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "200 — CSS restored and page cache refreshed"
+msgstr ""
+
+msgid "404 — stylesheet missing"
+msgstr ""
+
+msgid "About the plugin"
+msgstr ""
+
+msgid "Access denied."
+msgstr ""
+
+msgid "Activation"
+msgstr ""
+
+msgid "Active kit changed"
+msgstr ""
+
+msgid "Async CSS"
+msgstr ""
+
+msgid "Author and support"
+msgstr ""
+
+msgid "Automatic WP-Cron is disabled. Background monitoring requires an external cron runner."
+msgstr ""
+
+msgid "Available"
+msgstr ""
+
+msgid "CSS combination"
+msgstr ""
+
+msgid "CSS file restored and verified locally"
+msgstr ""
+
+msgid "CSS generation failed"
+msgstr ""
+
+msgid "CSS is hosted on an unverified origin."
+msgstr ""
+
+msgid "CSS minification"
+msgstr ""
+
+msgid "CSS output method changed"
+msgstr ""
+
+msgid "CSS reachable, but the document stylesheet was not in the HTML. It may be inline or optimized."
+msgstr ""
+
+msgid "CSS recovery and cache diagnostics"
+msgstr ""
+
+msgid "Cache integrations"
+msgstr ""
+
+msgid "Cache purge failed"
+msgstr ""
+
+msgid "Check CSS URLs"
+msgstr ""
+
+msgid "Check and repair missing CSS"
+msgstr ""
+
+msgid "Checked CSS URLs returned CSS"
+msgstr ""
+
+msgid "Choose a public page ID without password protection."
+msgstr ""
+
+msgid "Could not create a LiteSpeed purge token."
+msgstr ""
+
+msgid "Could not read document list"
+msgstr ""
+
+msgid "Deactivate the older Elementor Style Guard build to start Style Guard for Elementor."
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Diagnostics"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Document"
+msgstr ""
+
+msgid "Document saved"
+msgstr ""
+
+msgid "Document scan complete"
+msgstr ""
+
+msgid "Document scan complete with errors"
+msgstr ""
+
+msgid "Elementor CSS API"
+msgstr ""
+
+msgid "Elementor cleared its files"
+msgstr ""
+
+msgid "Elementor generated no CSS for this document"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Error"
+msgstr ""
+
+msgid "Every five minutes (Style Guard)"
+msgstr ""
+
+msgid "Expected CSS file missing or empty after generation"
+msgstr ""
+
+msgid "Expected inline CSS missing after generation"
+msgstr ""
+
+msgid "Generate UCSS"
+msgstr ""
+
+msgid "HTTP check"
+msgstr ""
+
+msgid "Idle"
+msgstr ""
+
+msgid "If an Elementor stylesheet goes missing, a cached page can still point to it. Style Guard checks Elementor CSS, verifies the recovery, and then asks supported cache plugins to refresh the page."
+msgstr ""
+
+msgid "If the URLs return CSS but the page is visually broken, compare with CSS optimization disabled in LiteSpeed on a test site. Review minify, combine, asynchronous CSS and UCSS individually."
+msgstr ""
+
+msgid "Inline CSS regenerated"
+msgstr ""
+
+msgid "Interactive demo"
+msgstr ""
+
+msgid "Last scan: %1$s. Checked: %2$d. Regenerated: %3$d. Errors: %4$d."
+msgstr ""
+
+msgid "Last worker run"
+msgstr ""
+
+msgid "LiteSpeed CSS and cache settings"
+msgstr ""
+
+msgid "LiteSpeed purge loopback did not complete."
+msgstr ""
+
+msgid "Next scheduled worker"
+msgstr ""
+
+msgid "No matching cache integration active"
+msgstr ""
+
+msgid "No recognized external Elementor or optimizer CSS links in the HTML."
+msgstr ""
+
+msgid "None detected"
+msgstr ""
+
+msgid "OK"
+msgstr ""
+
+msgid "One or more CSS URLs did not return usable CSS"
+msgstr ""
+
+msgid "Open Diagnostics"
+msgstr ""
+
+msgid "Open Diagnostics to check the site, see recent repairs, or test CSS URLs for a public page."
+msgstr ""
+
+msgid "Open Plugins"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Page cache"
+msgstr ""
+
+msgid "Partial check. Some assets were not checked."
+msgstr ""
+
+msgid "Pending documents in current batches"
+msgstr ""
+
+msgid "Pending or in progress"
+msgstr ""
+
+msgid "Plugin or theme updated"
+msgstr ""
+
+msgid "Portfolio"
+msgstr ""
+
+msgid "Public URL checked"
+msgstr ""
+
+msgid "Public page ID"
+msgstr ""
+
+msgid "Public page check"
+msgstr ""
+
+msgid "Rebuild all document CSS"
+msgstr ""
+
+msgid "Recent activity"
+msgstr ""
+
+msgid "Request failed"
+msgstr ""
+
+msgid "Request received. Refresh to see background progress."
+msgstr ""
+
+msgid "Requested cache purge"
+msgstr ""
+
+msgid "Requested in dashboard"
+msgstr ""
+
+msgid "Reset demo"
+msgstr ""
+
+msgid "Restore CSS in demo"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Retry limit reached"
+msgstr ""
+
+msgid "Sample page"
+msgstr ""
+
+msgid "Scheduled check"
+msgstr ""
+
+msgid "Selected projects and recent work"
+msgstr ""
+
+msgid "Site scan"
+msgstr ""
+
+msgid "Style Guard for Elementor requires an active version of Elementor with a supported CSS API."
+msgstr ""
+
+msgid "Support development via PayPal"
+msgstr ""
+
+msgid "Support via PayPal"
+msgstr ""
+
+msgid "The background worker is overdue. Check your WP-Cron configuration."
+msgstr ""
+
+msgid "The public page returned HTTP %s."
+msgstr ""
+
+msgid "The selected URL uses a different site origin."
+msgstr ""
+
+msgid "The selected document is no longer public."
+msgstr ""
+
+msgid "The selected page is also checked after completed site scans. The request uses no login cookies and does not measure the visual layout."
+msgstr ""
+
+msgid "The server could not fetch the public page."
+msgstr ""
+
+msgid "Theme switched"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Trigger"
+msgstr ""
+
+msgid "Try a simulated recovery. The demo uses sample data and makes no changes to your site."
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Unrecognized Elementor CSS status"
+msgstr ""
+
+msgid "Visitor request"
+msgstr ""
+
+msgid "WP Fastest Cache requires Internal Embedding and inactive Element Caching in Elementor. Check those settings before enabling its page cache."
+msgstr ""
+
+msgid "WordPress.org profile"
+msgstr ""
